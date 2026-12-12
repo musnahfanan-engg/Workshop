@@ -98,8 +98,8 @@ def delete_conversation(filename):
 
 
 st.set_page_config(
-    page_title="GhousiaWomenPower-GPT",
-    page_icon="GW",
+    page_title="Musnah Fanan AI",
+    page_icon="MFA",
     layout="wide",
 )
 
@@ -143,7 +143,7 @@ if "conversation" not in st.session_state:
 
 
 with st.sidebar:
-    st.markdown('<div class="sidebar-title">GhousiaWomenPower-GPT</div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-title">Musnah Fanan AI</div>', unsafe_allow_html=True)
 
     if st.button("＋ New chat", use_container_width=True, type="primary"):
         new_conversation()
@@ -237,7 +237,7 @@ for message in conversation["messages"]:
             st.markdown(message["content"])
 
 
-prompt = st.chat_input("Message GhousiaWomenPower-GPT")
+prompt = st.chat_input("Message Musnah Fanan AI")
 if prompt:
     conversation["messages"].append({"role": "user", "content": prompt})
     conversation["title"] = conversation_title(conversation["messages"])
